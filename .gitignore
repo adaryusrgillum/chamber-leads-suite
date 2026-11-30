@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Temp / OS
+.DS_Store
+Thumbs.db
+*.tmp
+*-wal
+*-shm
+
+# Android Gradle caches & build intermediates (keep dist/*.apk and bundled assets/*.db)
+android-app/.gradle/
+android-app/local.properties
+android-app/app/build/
+android-app/build/
+android-app/.idea/
+*.iml
