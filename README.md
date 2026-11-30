@@ -1,5 +1,7 @@
 # Tri-State Chamber Leads Suite (WV · PA · OH)
 
+> **Download Samsung Galaxy S25 Ultra APK (v1.0.0):** [TriStateChamberLeads-S25Ultra.apk](https://github.com/adaryusrgillum/chamber-leads-suite/releases/download/v1.0.0/TriStateChamberLeads-S25Ultra.apk) · [View v1.0.0 Release](https://github.com/adaryusrgillum/chamber-leads-suite/releases/tag/v1.0.0)
+
 Resumable multi-platform Chamber of Commerce scraper and offline-first Samsung Galaxy S25 Ultra (Android 15 / API 35) Jetpack Compose APK.
 
 ## Scraped Dataset Summary
